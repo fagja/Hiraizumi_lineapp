@@ -1,8 +1,14 @@
 # Hiraizumi LINE
 
-A team prototype for bringing local information to residents of Hiraizumi, Iwate, Japan, through the LINE messaging app.
+How can residents find the town newsletter, waste collection information, and weather notices without searching several websites? Our team built a LINE prototype that puts those resources in one conversation.
 
-平泉町の広報や暮らしの情報に、普段使っているLINEからアクセスできるようにする共同開発の試作です。
+岩手県平泉町の役場に私たちから連絡し、住民や観光客への情報発信について担当者に話を伺いました。そこで聞いた課題をもとに、暮らしに必要な情報をLINEから探せる仕組みを提案し、チームで開発しました。
+
+## Working with the town
+
+In 2022, my teammates and I approached the Hiraizumi town office to learn where staff had difficulty reaching residents and visitors. I helped interview staff, propose a LINE-based approach, and build the prototype. We used a menu for information people look up themselves and separate scripts for time-sensitive updates.
+
+Our team also explored how visitors could share local photos through [Instagram](https://github.com/fagja/Hiraizumi_instagram) and how a [community survey](https://github.com/fagja/Hiraizumi_form) could help staff understand residents' news habits.
 
 ## What residents would see
 
@@ -25,4 +31,4 @@ The 2022 prototype uses Python, Requests, Beautiful Soup, Flask, and the LINE Me
 
 **Use a dedicated test channel only.** Running or importing the menu script changes the channel's default menu. The two notification scripts can send real broadcasts, and repeat runs can send duplicates. The sample app logs webhook bodies and should stay off the public internet.
 
-The scrapers depend on the original page layouts. Verify the URLs, selectors, dates, and messages against test data before experimenting. This project is an archive, not an official emergency alert service.
+The scrapers depend on the original page layouts. Verify the URLs, selectors, dates, and messages against test data before experimenting. Do not rely on this prototype for emergency alerts.
